@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/neofetch.png" alt="margbug01@github · neofetch" width="100%">
+  <img src="assets/neofetch.png" alt="margbug01@github · neofetch --summon" width="100%">
 </p>
 
 <p align="center">
